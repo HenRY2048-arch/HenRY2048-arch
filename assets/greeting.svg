@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 58" role="img" aria-labelledby="greeting-title greeting-desc">
+  <title id="greeting-title">HenRY typed introduction</title>
+  <desc id="greeting-desc">HELLO, I'M HenRY and 你好，我是HenRY in a repeating typing animation.</desc>
+  <style>
+    text{font-weight:400;font-style:normal;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"dlig" 0;}
+    .en{font-family:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;font-size:30px;}
+    .cn{font-family:FangSong,"STFangsong","FangSong_GB2312",SimSun,"Noto Serif CJK SC",serif;font-size:31px;}
+  </style>
+  <g fill="#447EA8">
+    <text class="en" x="107" y="38" opacity="0">H<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.051471;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="125" y="38" opacity="0">E<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.063235;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="143" y="38" opacity="0">L<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.075;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="161" y="38" opacity="0">L<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.086765;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="179" y="38" opacity="0">O<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.098529;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="197" y="38" opacity="0">,<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.110294;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="251" y="38" opacity="0">I<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.145588;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="269" y="38" opacity="0">&apos;<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.157353;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="287" y="38" opacity="0">M<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.169118;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="323" y="38" opacity="0">H<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.192647;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="341" y="38" opacity="0">e<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.204412;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="359" y="38" opacity="0">n<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.216176;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="377" y="38" opacity="0">R<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.227941;0.411765;1" values="0;1;0;0"/></text>
+    <text class="en" x="395" y="38" opacity="0">Y<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.239706;0.411765;1" values="0;1;0;0"/></text>
+    <text class="cn" x="135" y="38" opacity="0">你<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.463235;0.845588;1" values="0;1;0;0"/></text>
+    <text class="cn" x="167" y="38" opacity="0">好<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.481618;0.845588;1" values="0;1;0;0"/></text>
+    <text class="cn" x="199" y="38" opacity="0">，<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.845588;1" values="0;1;0;0"/></text>
+    <text class="cn" x="231" y="38" opacity="0">我<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.518382;0.845588;1" values="0;1;0;0"/></text>
+    <text class="cn" x="263" y="38" opacity="0">是<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.536765;0.845588;1" values="0;1;0;0"/></text>
+    <text class="en" x="295" y="38" opacity="0">H<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.555147;0.845588;1" values="0;1;0;0"/></text>
+    <text class="en" x="313" y="38" opacity="0">e<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.573529;0.845588;1" values="0;1;0;0"/></text>
+    <text class="en" x="331" y="38" opacity="0">n<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.591912;0.845588;1" values="0;1;0;0"/></text>
+    <text class="en" x="349" y="38" opacity="0">R<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.610294;0.845588;1" values="0;1;0;0"/></text>
+    <text class="en" x="367" y="38" opacity="0">Y<animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.628676;0.845588;1" values="0;1;0;0"/></text>
+  </g>
+  <rect x="107" y="10" width="2.4" height="31" fill="#447EA8" opacity="0">
+    <animate attributeName="x" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.051471;0.063235;0.075;0.086765;0.098529;0.110294;0.122059;0.133824;0.145588;0.157353;0.169118;0.180882;0.192647;0.204412;0.216176;0.227941;0.239706;0.411765;0.463235;0.481618;0.5;0.518382;0.536765;0.555147;0.573529;0.591912;0.610294;0.628676;0.845588;1" values="107;125;143;161;179;197;215;233;251;269;287;305;323;341;359;377;395;413;107;167;199;231;263;295;313;331;349;367;385;135;107"/>
+    <animate attributeName="opacity" dur="6.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.033824;0.411765;0.445588;0.845588;1" values="0;1;0;1;0;0"/>
+  </rect>
+</svg>

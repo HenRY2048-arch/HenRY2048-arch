@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**HenRY2048-arch/HenRY2048-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/greeting.svg" width="520" alt="HELLO,  I'M HenRY / 你好，我是HenRY" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://www.cnblogs.com/HenRY2048arch">
+  <img src="assets/cnblogs-badge.svg" width="104" height="28" alt="cnblogs" />
+</a>
+
+</div>
+
+---
+
+## 01. Brief Introduction
+
+📍 Undergraduate student majoring in Data Science and Big Data Technology<br/>
+📖 Passionate about AI Data Engineering, with ongoing efforts to build a strong foundation in data development. Eager to learn from experienced professionals in the industry.<br/>
+✉️ Contact: henry_huang125@163.com
+
+---
+
+## 02. tech & tools
+
+<div align="center">
+
+<img src="assets/tech-icons.svg" width="610" alt="Technical stack icons" />
+
+</div>
