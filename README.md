@@ -12,7 +12,7 @@
 
 ---
 
-## 01. Brief Introduction
+## 🤝Brief Introduction
 
 📍 Undergraduate student majoring in Data Science and Big Data Technology<br/>
 📖 Passionate about AI Data Engineering, with ongoing efforts to build a strong foundation in data development. Eager to learn from experienced professionals in the industry.<br/>
@@ -20,10 +20,13 @@
 
 ---
 
-## 02. tech & tools
+## 🔧tech & tools
 
 <div align="center">
 
-<img src="assets/tech-icons.svg" width="610" alt="Technical stack icons" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-icons-dark.svg" />
+  <img src="assets/tech-icons-light.svg" width="620" alt="Technical stack icons" />
+</picture>
 
 </div>
