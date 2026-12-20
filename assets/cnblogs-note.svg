@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 34" role="img" aria-labelledby="cnblogs-note-title">
+  <title id="cnblogs-note-title">See here for some personal thoughts. &lt;--- 此处可览愚见一二。</title>
+  <style>
+    text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"dlig" 0;}
+    .en{font-family:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;font-size:10px;font-weight:400;}
+    .cn{font-family:FangSong,"STFangsong","FangSong_GB2312",SimSun,serif;font-size:11px;font-weight:700;stroke:#447EA8;stroke-width:.55px;stroke-linejoin:round;paint-order:stroke fill;}
+  </style>
+  <g fill="#447EA8">
+    <text class="en" x="6" y="14" xml:space="preserve">     See here for some personal thoughts.</text>
+    <text class="en" x="6" y="32">&lt;--- </text>
+    <text class="cn" x="36" y="32">此处可览愚见一二。</text>
+  </g>
+</svg>
