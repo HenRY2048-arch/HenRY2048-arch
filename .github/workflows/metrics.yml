@@ -1,0 +1,59 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  indepth-languages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate light indepth languages card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics-languages-light.svg
+          base: ""
+          config_timezone: Asia/Shanghai
+          commits_authoring: >-
+            HenRY2048-arch,
+            HenRY2048-arch@users.noreply.github.com,
+            henry_huang125@163.com
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_ignored: >-
+            html, css, tex, less, dockerfile, makefile, qmake, lex, cmake, shell, gnuplot
+          plugin_languages_details: lines, bytes-size
+          plugin_languages_limit: 4
+          plugin_languages_analysis_timeout: 15
+          extras_css: |
+            h2, h3 { color: #2E6E9E !important; }
+            .field { color: #57606A !important; }
+            small { color: #6E7781 !important; }
+
+      - name: Generate dark indepth languages card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics-languages-dark.svg
+          base: ""
+          config_timezone: Asia/Shanghai
+          commits_authoring: >-
+            HenRY2048-arch,
+            HenRY2048-arch@users.noreply.github.com,
+            henry_huang125@163.com
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_ignored: >-
+            html, css, tex, less, dockerfile, makefile, qmake, lex, cmake, shell, gnuplot
+          plugin_languages_details: lines, bytes-size
+          plugin_languages_limit: 4
+          plugin_languages_analysis_timeout: 15
+          extras_css: |
+            h2, h3 { color: #7FC8FF !important; }
+            .field { color: #C9D1D9 !important; }
+            small { color: #9DA7B3 !important; }
+            code { color: #C9D1D9 !important; background-color: #ffffff1f !important; }
