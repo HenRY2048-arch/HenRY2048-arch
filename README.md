@@ -1,16 +1,16 @@
 <table width="100%">
 <tr>
-<td width="40%" align="left" valign="middle">
-<img src="assets/greeting.svg" width="290" alt="HELLO,  I'M HenRY / 你好，我是HenRY" />
+<td width="47%" align="left" valign="middle">
+<img src="assets/greeting.svg" width="390" alt="HELLO,  I'M HenRY / 你好，我是HenRY" />
 <br/>
 <a href="https://www.cnblogs.com/HenRY2048arch">
-  <img src="assets/cnblogs-badge.svg" width="104" height="28" alt="cnblogs" />
+  <img src="assets/cnblogs-badge.svg" width="140" alt="cnblogs" />
 </a>
 </td>
-<td width="60%" align="right" valign="middle">
+<td width="53%" align="right" valign="middle">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="metrics-languages-dark.svg" />
-  <img src="metrics-languages-light.svg" width="480" alt="In-depth language analysis" />
+  <img src="metrics-languages-light.svg" width="430" alt="In-depth language analysis" />
 </picture>
 </td>
 </tr>

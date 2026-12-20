@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 jobs:
   indepth-languages:
@@ -16,6 +19,8 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics-languages-light.svg
+          output_action: commit
+          committer_message: "chore: update metrics [skip ci]"
           base: ""
           config_timezone: Asia/Shanghai
           commits_authoring: >-
@@ -39,6 +44,8 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics-languages-dark.svg
+          output_action: commit
+          committer_message: "chore: update metrics [skip ci]"
           base: ""
           config_timezone: Asia/Shanghai
           commits_authoring: >-
