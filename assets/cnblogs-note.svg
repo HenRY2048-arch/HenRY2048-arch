@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 38" role="img" aria-labelledby="cnblogs-note-title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 38" role="img" aria-labelledby="cnblogs-note-title">
   <title id="cnblogs-note-title">See here for some personal thoughts. &lt;--- 此处可览愚见一二。</title>
   <style>
     text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"dlig" 0;}
-    .en{font-family:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;font-size:12px;font-weight:400;letter-spacing:-.15px;}
-    .arrow{font-family:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;font-size:12px;font-weight:700;letter-spacing:-.15px;stroke:#447EA8;stroke-width:.45px;stroke-linejoin:round;paint-order:stroke fill;}
-    .cn{font-family:FangSong,"STFangsong","FangSong_GB2312",SimSun,serif;font-size:13px;font-weight:700;stroke:#447EA8;stroke-width:.65px;stroke-linejoin:round;paint-order:stroke fill;}
+    .en{font-family:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;font-size:13px;font-weight:400;}
+    .arrow{font-family:"Cascadia Mono","Cascadia Code",Consolas,"Courier New",monospace;font-size:13px;font-weight:700;stroke:#447EA8;stroke-width:.5px;stroke-linejoin:round;paint-order:stroke fill;}
+    .cn{font-family:FangSong,"STFangsong","FangSong_GB2312",SimSun,serif;font-size:15px;font-weight:700;stroke:#447EA8;stroke-width:.75px;stroke-linejoin:round;paint-order:stroke fill;}
   </style>
   <g fill="#447EA8">
-    <text class="en" x="0" y="10.5" xml:space="preserve">See here for some personal thoughts.</text>
-    <text class="arrow" x="0" y="35.5">&lt;--- </text>
-    <text class="cn" x="35.3" y="35.5">此处可览愚见一二。</text>
+    <text class="en" x="10" y="13" textLength="263" lengthAdjust="spacing">See here for some personal thoughts.</text>
+    <text class="arrow" x="10" y="34.5">&lt;--- </text>
+    <text class="cn" x="49" y="34.5">此处可览愚见一二。</text>
   </g>
 </svg>

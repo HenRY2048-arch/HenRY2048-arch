@@ -3,12 +3,12 @@
 <td align="left" valign="middle">
 <img src="assets/greeting.svg" width="390" alt="HELLO,  I'M HenRY / 你好，我是HenRY" />
 <br/>
-<a href="https://www.cnblogs.com/HenRY2048arch"><img src="assets/cnblogs-badge.svg" width="141" height="38" align="bottom" alt="cnblogs" /></a><img src="assets/cnblogs-note.svg" width="256" height="38" align="bottom" alt="See here for some personal thoughts. &lt;--- 此处可览愚见一二。" />
+<a href="https://www.cnblogs.com/HenRY2048arch"><img src="assets/cnblogs-badge.svg" width="141" height="38" align="bottom" alt="cnblogs" /></a><img src="assets/cnblogs-note.svg" width="274" height="38" align="bottom" alt="See here for some personal thoughts. &lt;--- 此处可览愚见一二。" />
 </td>
 <td align="right" valign="middle">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="metrics-languages-dark.svg" />
-  <img src="metrics-languages-light.svg" width="380" alt="In-depth language analysis" />
+  <img src="metrics-languages-light.svg" width="375" alt="In-depth language analysis" />
 </picture>
 </td>
 </tr>
