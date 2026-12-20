@@ -7,8 +7,8 @@
     .cn{font-family:FangSong,"STFangsong","FangSong_GB2312",SimSun,serif;font-size:13px;font-weight:700;stroke:#447EA8;stroke-width:.65px;stroke-linejoin:round;paint-order:stroke fill;}
   </style>
   <g fill="#447EA8">
-    <text class="en" x="0" y="12" xml:space="preserve">See here for some personal thoughts.</text>
-    <text class="arrow" x="0" y="35">&lt;--- </text>
-    <text class="cn" x="35.3" y="35">此处可览愚见一二。</text>
+    <text class="en" x="0" y="10.5" xml:space="preserve">See here for some personal thoughts.</text>
+    <text class="arrow" x="0" y="35.5">&lt;--- </text>
+    <text class="cn" x="35.3" y="35.5">此处可览愚见一二。</text>
   </g>
 </svg>
