@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 298 37" role="img" aria-labelledby="cnblogs-note-title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 37" role="img" aria-labelledby="cnblogs-note-title">
   <title id="cnblogs-note-title">See here for some personal thoughts. &lt;--- 此处可览愚见一二。</title>
   <style>
     text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"dlig" 0;}
@@ -7,7 +7,7 @@
     .cn{font-family:FangSong,"STFangsong","FangSong_GB2312",SimSun,serif;font-size:13px;font-weight:700;stroke:#447EA8;stroke-width:.65px;stroke-linejoin:round;paint-order:stroke fill;}
   </style>
   <g fill="#447EA8">
-    <text class="en" x="6" y="15" xml:space="preserve">     See here for some personal thoughts.</text>
+    <text class="en" x="6" y="15" xml:space="preserve">See here for some personal thoughts.</text>
     <text class="arrow" x="6" y="35">&lt;--- </text>
     <text class="cn" x="41.3" y="35">此处可览愚见一二。</text>
   </g>
