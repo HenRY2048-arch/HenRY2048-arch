@@ -19,16 +19,16 @@ code { color: #C9D1D9 !important; background-color: #ffffff1f !important; }</sty
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 6.76mb of code in 743 edited files across 51 commits</small>
+                <small>estimation from 6.78mb of code in 762 edited files across 57 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="304.08251880123856" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="304.08251880123856" y="0" width="103.95140165335444" height="8" fill="#c22d40"/>
-                    <rect mask="url(#languages-bar)" x="408.033920454593" y="0" width="49.67775400810028" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="457.7116744626933" y="0" width="2.288325537306727" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="303.5983938829225" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="303.5983938829225" y="0" width="104.51826093638931" height="8" fill="#c22d40"/>
+                    <rect mask="url(#languages-bar)" x="408.1166548193118" y="0" width="49.59866284989722" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="457.71531766920907" y="0" width="2.284682330790955" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -66,8 +66,8 @@ code { color: #C9D1D9 !important; background-color: #ffffff1f !important; }</sty
                                 Scala
                             </div>
                             <small>
-                                <div>5.68k lines</div>
-                                <div>270 kB</div>
+                                <div>5.73k lines</div>
+                                <div>272 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
